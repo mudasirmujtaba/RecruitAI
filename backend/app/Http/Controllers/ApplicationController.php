@@ -46,7 +46,7 @@ class ApplicationController extends Controller
             'status' => 'applied',
         ]);
 
-        // Synchronous for the MVP (per plan); would be a queued job at scale.
+        // Runs synchronously; move to a queued job at scale.
         $evaluator->evaluate($application);
 
         return response()->json($application->fresh(), 201);

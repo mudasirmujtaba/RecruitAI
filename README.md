@@ -54,25 +54,25 @@ assessment result into a single ranking score:
 ## Key Features
 
 ### For HR / Recruiters
-- 📊 **HR Dashboard** — live hiring funnel (applied → evaluated → tested → shortlisted → interview → hired), headline stats, and recent applications
-- 📋 **Job opening management** — create, edit, close/reopen openings with structured requirements and required skills
-- 🤖 **AI applicant evaluation** — fit score (0–100), matched/missing skills, a written assessment summary, and a shortlist/maybe/reject recommendation per applicant
-- 📝 **Assessment builder** — attach an MCQ test to any opening; auto-scored on submission
-- 🏆 **Ranked shortlist** — applicants sorted by combined final score with one-click Shortlist / Interview / Hire / Reject actions
-- ✅ **Onboarding task board** — kanban (to-do / in progress / done) for interview- and hire-stage candidates
-- 📄 **Resume access** — download any applicant's original PDF; read cover letters inline
+- **HR Dashboard** — live hiring funnel (applied → evaluated → tested → shortlisted → interview → hired), headline stats, and recent applications
+- **Job opening management** — create, edit, close/reopen openings with structured requirements and required skills
+- **AI applicant evaluation** — fit score (0–100), matched/missing skills, a written assessment summary, and a shortlist/maybe/reject recommendation per applicant
+- **Assessment builder** — attach an MCQ test to any opening; auto-scored on submission
+- **Ranked shortlist** — applicants sorted by combined final score with one-click Shortlist / Interview / Hire / Reject actions
+- **Onboarding task board** — kanban (to-do / in progress / done) for interview- and hire-stage candidates
+- **Resume access** — download any applicant's original PDF; read cover letters inline
 
 ### For Candidates
-- 🔍 Browse open positions with skill tags and clean, compact job cards
-- 📤 Apply with a PDF resume + cover letter (one application per opening)
-- 🧪 Take the role's assessment directly in the browser (single attempt)
-- 📈 Track application status in real time (results stay internal to HR — candidates see stage, not scores)
-- 📋 See onboarding tasks assigned to them after hiring
+- Browse open positions with skill tags and clean, compact job cards
+- Apply with a PDF resume + cover letter (one application per opening)
+- Take the role's assessment directly in the browser (single attempt)
+- Track application status in real time (results stay internal to HR — candidates see stage, not scores)
+- See onboarding tasks assigned to them after hiring
 
 ### Platform
-- 🔐 Token authentication (Laravel Sanctum) with role-based access control (admin / recruiter / candidate)
-- 🛡️ Server-side enforcement of every role rule — hidden answer keys, internal-only scores, guarded routes
-- 🎨 Connect-branded, fully responsive UI (desktop → mobile)
+- Token authentication (Laravel Sanctum) with role-based access control (admin / recruiter / candidate)
+- Server-side enforcement of every role rule — hidden answer keys, internal-only scores, guarded routes
+- Connect-branded, fully responsive UI (desktop → mobile)
 
 ## Screenshots
 
@@ -326,9 +326,8 @@ Deliberately out of scope for the MVP, listed as next steps:
 
 <div align="center">
 
-Built by **Mudasir Mujtaba** for the Connect Marketing Communications software developer assignment —
-Laravel · React · PostgreSQL · Groq
+Developed by **Mudasir Mujtaba**
 
-*where insights meet ideas!*
+Laravel · React · PostgreSQL · Groq
 
 </div>

@@ -14,17 +14,17 @@ class DatabaseSeeder extends Seeder
     {
         $admin = User::firstOrCreate(
             ['email' => 'admin@demo.com'],
-            ['name' => 'Admin Recruiter', 'password' => Hash::make('password'), 'role' => 'admin'],
+            ['name' => 'Admin User', 'password' => Hash::make('password'), 'role' => 'admin'],
         );
 
         User::firstOrCreate(
             ['email' => 'recruiter@demo.com'],
-            ['name' => 'Rania Recruiter', 'password' => Hash::make('password'), 'role' => 'recruiter'],
+            ['name' => 'Sarah Ahmed', 'password' => Hash::make('password'), 'role' => 'recruiter'],
         );
 
         User::firstOrCreate(
             ['email' => 'candidate@demo.com'],
-            ['name' => 'Carlos Candidate', 'password' => Hash::make('password'), 'role' => 'candidate'],
+            ['name' => 'Ali Raza', 'password' => Hash::make('password'), 'role' => 'candidate'],
         );
 
         $laravelJob = JobOpening::firstOrCreate(
